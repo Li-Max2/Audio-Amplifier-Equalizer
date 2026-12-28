@@ -24,7 +24,7 @@ Testing focused on whether the filters separated the frequencies correctly, whet
 ## Results
 
 The speaker played audio! Also turning the knobs made noticeable changes to the sound. The amplifier also exceeded the 400 mW output target at all three test frequencies. Here is a quick video of the knobs turned in the best way to give a clear sound output":
-(https://github.com/user-attachments/assets/92a08a2e-728f-49bd-9e8f-952aec42e663)
+[(https://github.com/user-attachments/assets/92a08a2e-728f-49bd-9e8f-952aec42e663)](https://github.com/user-attachments/assets/92a08a2e-728f-49bd-9e8f-952aec42e663)
 
 ## Full report
 
