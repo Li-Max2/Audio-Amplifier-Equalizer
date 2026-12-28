@@ -30,10 +30,6 @@ Here is a quick video with the knobs adjusted for a clear sound output:
 
 https://github.com/user-attachments/assets/26ba9aaf-3be3-4b34-b84a-14a0b903f30e
 
-Another demo of the circuit:
-
-https://github.com/user-attachments/assets/92a08a2e-728f-49bd-9e8f-952aec42e663
-
 ## Full report
 
 The [project report](https://github.com/user-attachments/files/36569778/Audio.Equalizer.Final.Report.1.pdf) includes the circuit diagram, calculations, and test results.
