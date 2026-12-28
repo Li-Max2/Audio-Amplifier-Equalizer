@@ -2,7 +2,7 @@
 
 An audio circuit that lets you change how a speaker sounds using separate bass, midrange, and treble knobs, along with an overall volume control.
 
-The idea was pretty simple: take an audio signal, adjust different parts of the sound, and amplify it enough to play through a speaker.
+It takes in an audio signal, adjusts different parts of the sound, and amplifies it enough to play through an 8Ω speaker.
 
 ## How it works
 
