@@ -1,16 +1,16 @@
-# Audio Amplifier & Equalizer
+# Audio Amplifier & Equalizer (see final report at end)
 
-An audio circuit that lets you change how a speaker sounds using separate bass, midrange, and treble knobs, along with an overall volume control.
+An audio amp+equalizer circuit that lets you change how a speaker sounds using bass, midrange, and treble knobs, along with an overall volume control!
 
-It takes in an audio signal, adjusts different parts of the sound, and amplifies it enough to play through an 8 Ω speaker.
+It takes in an audio signal -> adjusts different parts of the sound -> amplifies it enough to play through an 8 Ω speaker.
 
 ## How it works
 
 The circuit splits the incoming audio into three parts:
 
-- **Bass:** 
-- **Midrange:**
-- **Treble:**
+- **Bass** 
+- **Midrange**
+- **Treble**
 
 Each part has its own knob to adjust its level. The signals are then combined and sent through an amplifier to drive the speaker.
 
